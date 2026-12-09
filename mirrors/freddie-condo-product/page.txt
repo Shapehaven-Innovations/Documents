@@ -113,7 +113,6 @@ Get Started
 TPO Direct Access Sign-up
 TPO Sponsored Access Sign-up
 Software Provider
-API Solutions
 Origination APIs
 Getting Started with APIs
 ECO: Evaluate | Compare | Optimize
@@ -169,7 +168,6 @@ TPO Direct Access Sign-up
 TPO Sponsored Access Sign-up
 Software Provider
 Spacer
-API Solutions
 ECO: Evaluate | Compare | Optimize
 Uniform Mortgage Data Program (UMDP)
 Uniform Instruments
