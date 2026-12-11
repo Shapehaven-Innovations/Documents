@@ -52,6 +52,7 @@ Joint Committee on Public Counsel Oversight(JCPO)
 Joint Legislative Auditing Committee (JLAC)
 Joint Legislative Budget Commission (JLBC)
 Joint Select Committee on Collective Bargaining (JSCB)
+Joint Select Committee on Security & Threat Assessment (JSTA)
 Office of Program Policy Analysis & Government Accountability (OPPAGA)
 Auditor General
 Commission on Ethics
